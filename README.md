@@ -1,1 +1,1 @@
-Code in this repo demonstrates a use of the uiRecordApi.  Major inspiration was drawn from this excellent post[https://sachin.phenoble.com/blogs/how-to-use-uiRecordApi-to-create-update-delete-the-record-in-lwc.html].
+Code in this repo demonstrates a use of the uiRecordApi.  Major inspiration was drawn from [this excellent post](https://sachin.phenoble.com/blogs/how-to-use-uiRecordApi-to-create-update-delete-the-record-in-lwc.html).
