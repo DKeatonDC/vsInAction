@@ -1,0 +1,19 @@
+<template>
+    <lightning-card title="Use lightning/uiRecordApi with edits 86" icon-name="standard:record">
+       <div class="slds-m-around_medium">
+
+        <lightning-layout>
+            <lightning-layout-item padding="around-small" size="6">
+                <lightning-input name="Name" label="Name" value={name} onchange={changehandler} class="slds-m-bottom_x-small" ></lightning-input>
+                <lightning-input name="FirstName" label="First Name" value={firstName} onchange={changehandler} class="slds-m-bottom_x-small" ></lightning-input>
+                <lightning-input name="LastName" label="Last Name" value={lastName} onchange={changehandler} class="slds-m-bottom_x-small" ></lightning-input>
+                <lightning-input name="Street" label="Street" value={price} onchange={changehandler} class="slds-m-bottom_x-small" ></lightning-input>
+                <lightning-input name="Phone" label="Phone" value={phone} onchange={changehandler} class="slds-m-bottom_x-small" ></lightning-input>
+                <p><lightning-formatted-text value="Check Below to Make an Account" ></lightning-formatted-text></p>
+                <lightning-input type="checkbox-button" name="AccountBox" label="Account" onchange={changehandler}></lightning-input>
+                <lightning-button label="Create Record" onclick={createRecord}></lightning-button>
+            </lightning-layout-item>
+        </lightning-layout>
+        </div>
+    </lightning-card>
+</template>
